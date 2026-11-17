@@ -86,7 +86,7 @@ Khi rút mạng: chỉ lần tải dữ liệu đầu tiên và `nltk.download` 
 **Kết quả đúng** khi chạy xong (thấy `XONG.`):
 
 - `reconcile`: 33 danh mục, 0 lệch; app nb02 = db = 9 638; review nb02 = db = 28 250.
-- `04-olap-queries.sql`: 6 truy vấn OLAP (95 / 150 / 21 / 99 / 33 / 33 dòng).
+- `04-olap-queries.sql`: 7 truy vấn OLAP (95 / 150 / 21 / 99 / 33 / 33 / 33 dòng).
 - `outputs/results.json` được ghi lại.
 
 Đã kiểm tra trên máy sạch (Windows, venv mới, database trống) ở cả hai chế độ: có mạng và rút mạng.
